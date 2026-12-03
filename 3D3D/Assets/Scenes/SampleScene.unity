@@ -9049,7 +9049,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &880202649
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11655,8 +11655,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 745015371}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -13738,8 +13738,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1929859971}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.28571427, y: 0}
+  m_AnchorMax: {x: 0.28571427, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -17140,7 +17140,7 @@ RectTransform:
   m_Father: {fileID: 1935283320}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -20206,8 +20206,8 @@ Transform:
   m_GameObject: {fileID: 1789715580}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 168.92241, y: 47.125282, z: -2.4}
-  m_LocalScale: {x: -405.36667, y: 7.4044337, z: -401.3711}
+  m_LocalPosition: {x: 184.5384, y: 47.125282, z: -2.4}
+  m_LocalScale: {x: -436.57993, y: 7.4044337, z: -401.3711}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 419385226}
@@ -21826,7 +21826,7 @@ RectTransform:
   m_Father: {fileID: 2090713570}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0.28571427, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -24180,8 +24180,8 @@ Transform:
   m_GameObject: {fileID: 2086879438}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 193.09822, y: 66.30113, z: -104.08926}
-  m_LocalScale: {x: 82.492195, y: 54.994797, z: 54.994797}
+  m_LocalPosition: {x: 187.9798, y: 66.30113, z: -104.08926}
+  m_LocalScale: {x: 92.72948, y: 54.994797, z: 54.994797}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
